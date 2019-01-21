@@ -1,5 +1,6 @@
-# Custom sidebar
-## Main Page
-## Second Page
-### Subtopic one
-### Subtopic two
+# [[Food Website|Home]]
+## [[Fruits|Fruits]]
+## [[Recipes|Recipes]]
+### [[Apple Pie|Apple-Pie]]
+### [[Banana Bread|Banana-Bread]]
+## [[Casseroles|Casseroles]]
