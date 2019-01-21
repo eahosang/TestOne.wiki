@@ -1,6 +1,6 @@
 This is a list of fruits that I have eaten.
 * [[Apples|Apple-Page]]
-* Bananas
+* [[Bananas|Banana-Page]]
 * Strawberries
 * Kiwis
 
